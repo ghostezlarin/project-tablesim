@@ -1,0 +1,51 @@
+html, body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+.section {
+    min-height: 100vh;
+    padding: 60px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contacts {
+    position: relative;
+    color: white;
+}
+
+.contacts video {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+}
+
+.contacts-content {
+    position: relative;
+    z-index: 2;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    background: rgba(0,0,0,.6);
+    backdrop-filter: blur(6px);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+}

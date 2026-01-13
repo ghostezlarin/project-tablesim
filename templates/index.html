@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section id="home" class="section hero">
+    <h1>{{ meta.title }}</h1>
+</section>
+
+<section id="services" class="section">
+    <h2>Услуги</h2>
+    <p>Строительство под ключ</p>
+</section>
+
+<section id="portfolio" class="section">
+    <h2>Портфолио</h2>
+    {% for item in portfolio %}
+        <div>{{ item.title }} — {{ item.description }}</div>
+    {% endfor %}
+</section>
+
+<section id="contacts" class="section contacts">
+    <video autoplay muted loop>
+        <source src="{{ url_for('static', filename='video/contacts.mp4') }}" type="video/mp4">
+    </video>
+    <div class="contacts-content">
+        <h2>Контакты</h2>
+        <p>{{ meta.phone }}</p>
+    </div>
+</section>
+
+{% endblock %}

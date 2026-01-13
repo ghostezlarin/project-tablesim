@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin</title>
+</head>
+<body>
+<h1>Заявки</h1>
+<table border="1">
+    <tr>
+        <th>Дата</th><th>Имя</th><th>Телефон</th><th>Сообщение</th>
+    </tr>
+    {% for r in requests %}
+    <tr>
+        <td>{{ r.created_at }}</td>
+        <td>{{ r.name }}</td>
+        <td>{{ r.phone }}</td>
+        <td>{{ r.message }}</td>
+    </tr>
+    {% endfor %}
+</table>
+</body>
+</html>
